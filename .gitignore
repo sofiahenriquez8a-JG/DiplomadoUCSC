@@ -1,0 +1,24 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Entorno y sistema
+.env
+.DS_Store
+
+# Frontend
+node_modules/
+dist/
+
+# Bases de datos SQLite
+*.sqlite
+*.sqlite3
+*.db
+
+# Archivos temporales
+*.log
+
