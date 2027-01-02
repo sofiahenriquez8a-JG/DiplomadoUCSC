@@ -2,5 +2,5 @@
 openpyxl==3.1.5
 ipykernel==7.3.0
 pandas>=2.2,<4
-fastapi
-uvicorn[standard]
+matplotlib
+seaborn
