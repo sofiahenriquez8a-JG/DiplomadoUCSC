@@ -5,6 +5,7 @@ from pathlib import Path
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import RedirectResponse
 
 CARPETA = Path(__file__).resolve().parent
 BASE = CARPETA / "datos" / "clinica_aleph.sqlite"
@@ -15,6 +16,9 @@ app = FastAPI(
     title="Clínica Aleph - API de inasistencias",
     version="1.0.0"
 )
+@app.get("/", include_in_schema=False)
+def inicio():
+    return RedirectResponse(url="/docs")
 
 app.add_middleware(
     CORSMiddleware,
