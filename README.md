@@ -58,13 +58,13 @@ Se analizaron 9.500 atenciones después de eliminar registros duplicados.
 - Atenciones realizadas: 7.983.
 - Atenciones canceladas: 453.
 
-# Según previsión
+## Según previsión
 
 - Isapre: 12,04%.
 - Particular: 11,57%.
 - Fonasa: 10,86%.
 
-# Según comuna
+## Según comuna
 
 - Ñuñoa registra la mayor tasa de inasistencia: 14,38%.
 - San Joaquín registra la menor tasa: 8,91%.
@@ -110,7 +110,7 @@ Abrir la dirección local que entrega Vite, normalmente:
 
 `http://localhost:5173`
 
-## ## Uso de inteligencia artificial
+## Uso de inteligencia artificial
 
 Se utilizó ChatGPT como herramienta de apoyo durante el desarrollo del proyecto Clínica Aleph.
 
@@ -137,4 +137,4 @@ La inteligencia artificial se utilizó como apoyo y no reemplazó la revisión d
 
 ---
 
-Proyecto – Diplomado UCSC
+Proyecto Sofía Henríquez Álvarez – Diplomado UCSC
